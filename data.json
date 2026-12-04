@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "items": [
     {
       "id": 501100,
@@ -1649,29 +1649,6 @@
     },
     {
       "id": 1000033,
-      "title": "2026년 수제화 아카데미",
-      "amount": "",
-      "period": "2026.04.21 ~ 2026.12.04",
-      "start": "2026-04-21",
-      "end": "2026-12-04",
-      "type": "교육/체험",
-      "source": "https://www.culture.go.kr/",
-      "note": "[대구 문화 알림] 2026년 수제화 아카데미. 장소: 전국. 분야: 교육/체험",
-      "color": "#FF2D55",
-      "tags": [
-        "culture",
-        "education"
-      ],
-      "areaCd": 27,
-      "areaNm": "대구",
-      "sigunguCd": 0,
-      "sigunguNm": "전체",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EA%B5%AD",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000034,
       "title": "왕영미 개인전 《Sunflower Codes》",
       "amount": "",
       "period": "2026.07.01 ~ 2026.12.31",
@@ -1694,7 +1671,7 @@
       "benefits": []
     },
     {
-      "id": 1000035,
+      "id": 1000034,
       "title": "개관 15주년 기념 소장품 특별전 《고야의 판화: 나는 그것을 보았다》",
       "amount": "",
       "period": "2026.09.15 ~ 2027.02.14",
@@ -1717,7 +1694,7 @@
       "benefits": []
     },
     {
-      "id": 1000036,
+      "id": 1000035,
       "title": "청소년 진로·직업 체험프로그램 <미술관에서 만나는 내:일>",
       "amount": "",
       "period": "2026.09.17 ~ 2026.12.10",
@@ -1740,7 +1717,7 @@
       "benefits": []
     },
     {
-      "id": 1000037,
+      "id": 1000036,
       "title": "2026 어미홀 프로젝트 《스테판 티데: 시간의 어긋남》",
       "amount": "",
       "period": "2026.10.20 ~ 2027.02.14",
@@ -1763,7 +1740,7 @@
       "benefits": []
     },
     {
-      "id": 1000038,
+      "id": 1000037,
       "title": "유리상자 시리즈展 우덕하 REVERSE FLOW",
       "amount": "",
       "period": "2026.10.27 ~ 2026.12.20",
@@ -1786,7 +1763,7 @@
       "benefits": []
     },
     {
-      "id": 1000039,
+      "id": 1000038,
       "title": "[대구] 보잉보잉",
       "amount": "",
       "period": "2026.10.30 ~ 2027.01.03",
@@ -1805,6 +1782,29 @@
       "sigunguCd": 0,
       "sigunguNm": "전체",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%86%A1%EC%A3%BD%EC%94%A8%EC%96%B4%ED%84%B0",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000039,
+      "title": "[대구] 북경반점",
+      "amount": "",
+      "period": "2026.11.03 ~ 2026.12.23",
+      "start": "2026-11-03",
+      "end": "2026-12-23",
+      "type": "공연",
+      "source": "https://www.culture.go.kr/",
+      "note": "[대구 문화 알림] [대구] 북경반점. 장소: 동아백화점 아트홀. 분야: 연극",
+      "color": "#FF9500",
+      "tags": [
+        "culture",
+        "theater"
+      ],
+      "areaCd": 27,
+      "areaNm": "대구",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EC%95%84%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%95%84%ED%8A%B8%ED%99%80",
       "isAd": false,
       "benefits": []
     },
@@ -1927,12 +1927,12 @@
       "id": 1000045,
       "title": "[대관공연] 캔들라이트 콘서트(8-12월)",
       "amount": "",
-      "period": "2026.08.01 ~ 2026.12.25",
+      "period": "2026.08.01 ~ 2026.12.26",
       "start": "2026-08-01",
-      "end": "2026-12-25",
+      "end": "2026-12-26",
       "type": "문화행사",
       "source": "https://www.culture.go.kr/",
-      "note": "[광주 문화 알림] [대관공연] 캔들라이트 콘서트(8-12월). 장소: 국립아시아문화전당 극장2. 분야: 기타",
+      "note": "[광주 문화 알림] [대관공연] 캔들라이트 콘서트(8-12월). 장소: 국립아시아문화전당 극장2. 분야: 음악/콘서트",
       "color": "#5AC8FA",
       "tags": [
         "culture"
@@ -3050,59 +3050,58 @@
     },
     {
       "id": 1000093,
-      "title": "[논산] 고스트",
+      "title": "2026 보령 송년콘서트",
       "amount": "",
-      "period": "2026.12.04 ~ 2026.12.04",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "type": "공연",
-      "source": "https://www.culture.go.kr/",
-      "note": "[충남 문화 알림] [논산] 고스트. 장소: 논산아트센터(구. 논산문화예술회관) 대공연장. 분야: 연극",
-      "color": "#FF9500",
-      "tags": [
-        "culture",
-        "theater"
-      ],
-      "areaCd": 44,
-      "areaNm": "충남",
-      "sigunguCd": 44230,
-      "sigunguNm": "논산시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%85%BC%EC%82%B0%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0%28%EA%B5%AC.%20%EB%85%BC%EC%82%B0%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80%29%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000094,
-      "title": "[청양] 서천 꽃밭 이야기",
-      "amount": "",
-      "period": "2026.12.04 ~ 2026.12.04",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
+      "period": "2026.12.05 ~ 2026.12.05",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
       "type": "문화행사",
       "source": "https://www.culture.go.kr/",
-      "note": "[충남 문화 알림] [청양] 서천 꽃밭 이야기. 장소: 청양문예회관 대공연장. 분야: 음악/콘서트",
+      "note": "[충남 문화 알림] 2026 보령 송년콘서트. 장소: 보령문화예술회관 대공연장. 분야: 음악/콘서트",
       "color": "#5AC8FA",
       "tags": [
         "culture"
       ],
       "areaCd": 44,
       "areaNm": "충남",
-      "sigunguCd": 44770,
-      "sigunguNm": "서천군",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EC%96%91%EB%AC%B8%EC%98%88%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
+      "sigunguCd": 44180,
+      "sigunguNm": "보령시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B3%B4%EB%A0%B9%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000094,
+      "title": "[공주] 모차르트 오페라 <코지 판 투테>",
+      "amount": "",
+      "period": "2026.12.05 ~ 2026.12.05",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "type": "문화행사",
+      "source": "https://www.culture.go.kr/",
+      "note": "[충남 문화 알림] [공주] 모차르트 오페라 <코지 판 투테>. 장소: 공주문예회관 대공연장. 분야: 음악/콘서트",
+      "color": "#5AC8FA",
+      "tags": [
+        "culture"
+      ],
+      "areaCd": 44,
+      "areaNm": "충남",
+      "sigunguCd": 44150,
+      "sigunguNm": "공주시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B3%B5%EC%A3%BC%EB%AC%B8%EC%98%88%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
       "isAd": false,
       "benefits": []
     },
     {
       "id": 1000095,
-      "title": "기부자의 밤",
+      "title": "[천안] 천안예술의전당 크리스마스 기념 공연: V.O.S & 최성수",
       "amount": "",
-      "period": "2026.12.04 ~ 2026.12.04",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
+      "period": "2026.12.05 ~ 2026.12.05",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
       "type": "문화행사",
       "source": "https://www.culture.go.kr/",
-      "note": "[서울 문화 알림] 기부자의 밤. 장소: 천안예술의전당 대공연장. 분야: 기타",
+      "note": "[서울 문화 알림] [천안] 천안예술의전당 크리스마스 기념 공연: V.O.S & 최성수. 장소: 천안예술의전당 대공연장. 분야: 음악/콘서트",
       "color": "#5AC8FA",
       "tags": [
         "culture"
@@ -3282,29 +3281,6 @@
     },
     {
       "id": 1000103,
-      "title": "김천시립소년소녀합창단 제29회 정기연주회 : 별의조각",
-      "amount": "",
-      "period": "2026.12.04 ~ 2026.12.04",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "type": "공연",
-      "source": "https://www.culture.go.kr/",
-      "note": "[경북 문화 알림] 김천시립소년소녀합창단 제29회 정기연주회 : 별의조각. 장소: 김천시문화예술회관 대공연장. 분야: 뮤지컬/오페라",
-      "color": "#FF9500",
-      "tags": [
-        "culture",
-        "theater"
-      ],
-      "areaCd": 47,
-      "areaNm": "경북",
-      "sigunguCd": 47150,
-      "sigunguNm": "김천시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B9%80%EC%B2%9C%EC%8B%9C%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000104,
       "title": "[안동] 꽃의비밀",
       "amount": "",
       "period": "2026.12.04 ~ 2026.12.05",
@@ -3329,7 +3305,7 @@
       ]
     },
     {
-      "id": 1000105,
+      "id": 1000104,
       "title": "[안동] 클래식과 함께하는 어린이 예술 극장 <오즈의 마법사>",
       "amount": "",
       "period": "2026.12.05 ~ 2026.12.05",
@@ -3347,6 +3323,28 @@
       "sigunguCd": 47170,
       "sigunguNm": "안동시",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%88%EB%8F%99%EC%8B%9C%EC%B2%AD%20%EB%8C%80%EB%8F%99%EA%B4%80%28%EA%B5%AC%20%EC%95%88%EB%8F%99%EC%8B%9C%EB%AF%BC%ED%9A%8C%EA%B4%80%29%20%EC%98%81%EB%82%A8%ED%99%80%28%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5%29",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000105,
+      "title": "[경산] 악단광칠 콘서트: 매우 춰라!",
+      "amount": "",
+      "period": "2026.12.05 ~ 2026.12.05",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "type": "문화행사",
+      "source": "https://www.culture.go.kr/",
+      "note": "[경북 문화 알림] [경산] 악단광칠 콘서트: 매우 춰라!. 장소: 경산시민회관 대강당. 분야: 음악/콘서트",
+      "color": "#5AC8FA",
+      "tags": [
+        "culture"
+      ],
+      "areaCd": 47,
+      "areaNm": "경북",
+      "sigunguCd": 47290,
+      "sigunguNm": "경산시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EC%82%B0%EC%8B%9C%EB%AF%BC%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B0%95%EB%8B%B9",
       "isAd": false,
       "benefits": []
     },
@@ -3466,29 +3464,6 @@
     },
     {
       "id": 1000111,
-      "title": "의미는 그렇게 만들어진다",
-      "amount": "",
-      "period": "2026.11.25 ~ 2027.02.14",
-      "start": "2026-11-25",
-      "end": "2027-02-14",
-      "type": "전시",
-      "source": "https://www.culture.go.kr/",
-      "note": "[경남 문화 알림] 의미는 그렇게 만들어진다. 장소: 경남도립미술관. 분야: 전시",
-      "color": "#AF52DE",
-      "tags": [
-        "culture",
-        "exhibition"
-      ],
-      "areaCd": 48,
-      "areaNm": "경남",
-      "sigunguCd": 0,
-      "sigunguNm": "전체",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%82%A8%EB%8F%84%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000112,
       "title": "《기계 인간 유령》",
       "amount": "",
       "period": "2026.11.25 ~ 2027.02.14",
@@ -3511,7 +3486,7 @@
       "benefits": []
     },
     {
-      "id": 1000113,
+      "id": 1000112,
       "title": "경남도립미술관 × 비바프 협력 스크리닝 《환영들: 렌즈, 눈, 스크린》",
       "amount": "",
       "period": "2026.11.25 ~ 2026.12.27",
@@ -3534,46 +3509,71 @@
       "benefits": []
     },
     {
-      "id": 1000114,
-      "title": "[김해] 국립합창단, Cinema Classics",
+      "id": 1000113,
+      "title": "의미는 그렇게 만들어진다",
       "amount": "",
-      "period": "2026.12.04 ~ 2026.12.04",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "type": "문화행사",
+      "period": "2026.11.25 ~ 2027.02.14",
+      "start": "2026-11-25",
+      "end": "2027-02-14",
+      "type": "전시",
       "source": "https://www.culture.go.kr/",
-      "note": "[경남 문화 알림] [김해] 국립합창단, Cinema Classics. 장소: 김해문화의전당 마루홀. 분야: 음악/콘서트",
-      "color": "#5AC8FA",
+      "note": "[경남 문화 알림] 의미는 그렇게 만들어진다. 장소: 경남도립미술관. 분야: 전시",
+      "color": "#AF52DE",
       "tags": [
-        "culture"
+        "culture",
+        "exhibition"
       ],
       "areaCd": 48,
       "areaNm": "경남",
-      "sigunguCd": 48250,
-      "sigunguNm": "김해시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B9%80%ED%95%B4%EB%AC%B8%ED%99%94%EC%9D%98%EC%A0%84%EB%8B%B9%20%EB%A7%88%EB%A3%A8%ED%99%80",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%82%A8%EB%8F%84%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000114,
+      "title": "제24회 초동고을미술회 작품전시회 <미리벌예향전>",
+      "amount": "",
+      "period": "2026.12.01 ~ 2026.12.06",
+      "start": "2026-12-01",
+      "end": "2026-12-06",
+      "type": "전시",
+      "source": "https://www.culture.go.kr/",
+      "note": "[경남 문화 알림] 제24회 초동고을미술회 작품전시회 <미리벌예향전>. 장소: 밀양아리랑아트센터. 분야: 전시",
+      "color": "#AF52DE",
+      "tags": [
+        "culture",
+        "exhibition"
+      ],
+      "areaCd": 48,
+      "areaNm": "경남",
+      "sigunguCd": 48270,
+      "sigunguNm": "밀양시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%80%EC%96%91%EC%95%84%EB%A6%AC%EB%9E%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0",
       "isAd": false,
       "benefits": []
     },
     {
       "id": 1000115,
-      "title": "창원시립교향악단제378회 정기연주회",
+      "title": "제11회 밀양민화협회 정기전 <맑은 바람, 연화에 머물다>",
       "amount": "",
-      "period": "2026.12.04 ~ 2026.12.04",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "type": "문화행사",
+      "period": "2026.12.01 ~ 2026.12.06",
+      "start": "2026-12-01",
+      "end": "2026-12-06",
+      "type": "전시",
       "source": "https://www.culture.go.kr/",
-      "note": "[경남 문화 알림] 창원시립교향악단제378회 정기연주회. 장소: 성산아트홀 대극장. 분야: 음악/콘서트",
-      "color": "#5AC8FA",
+      "note": "[경남 문화 알림] 제11회 밀양민화협회 정기전 <맑은 바람, 연화에 머물다>. 장소: 밀양아리랑아트센터. 분야: 전시",
+      "color": "#AF52DE",
       "tags": [
-        "culture"
+        "culture",
+        "exhibition"
       ],
       "areaCd": 48,
       "areaNm": "경남",
-      "sigunguCd": 48120,
-      "sigunguNm": "창원시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%82%B0%EC%95%84%ED%8A%B8%ED%99%80%20%EB%8C%80%EA%B7%B9%EC%9E%A5",
+      "sigunguCd": 48270,
+      "sigunguNm": "밀양시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%80%EC%96%91%EC%95%84%EB%A6%AC%EB%9E%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0",
       "isAd": false,
       "benefits": []
     },
