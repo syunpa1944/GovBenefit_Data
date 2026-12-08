@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-06",
+  "generated": "2026-12-08",
   "items": [
     {
       "id": 501100,
@@ -1927,12 +1927,12 @@
       "id": 1000045,
       "title": "[대관공연] 캔들라이트 콘서트(8-12월)",
       "amount": "",
-      "period": "2026.08.01 ~ 2026.12.25",
+      "period": "2026.08.01 ~ 2026.12.26",
       "start": "2026-08-01",
-      "end": "2026-12-25",
+      "end": "2026-12-26",
       "type": "문화행사",
       "source": "https://www.culture.go.kr/",
-      "note": "[광주 문화 알림] [대관공연] 캔들라이트 콘서트(8-12월). 장소: 국립아시아문화전당 극장2. 분야: 기타",
+      "note": "[광주 문화 알림] [대관공연] 캔들라이트 콘서트(8-12월). 장소: 국립아시아문화전당 극장2. 분야: 음악/콘서트",
       "color": "#5AC8FA",
       "tags": [
         "culture"
@@ -3418,14 +3418,14 @@
     },
     {
       "id": 1000109,
-      "title": "《기계 인간 유령》",
+      "title": "의미는 그렇게 만들어진다",
       "amount": "",
       "period": "2026.11.25 ~ 2027.02.14",
       "start": "2026-11-25",
       "end": "2027-02-14",
       "type": "전시",
       "source": "https://www.culture.go.kr/",
-      "note": "[경남 문화 알림] 《기계 인간 유령》. 장소: 경남도립미술관. 분야: 전시",
+      "note": "[경남 문화 알림] 의미는 그렇게 만들어진다. 장소: 경남도립미술관. 분야: 전시",
       "color": "#AF52DE",
       "tags": [
         "culture",
@@ -3441,14 +3441,14 @@
     },
     {
       "id": 1000110,
-      "title": "의미는 그렇게 만들어진다",
+      "title": "《기계 인간 유령》",
       "amount": "",
       "period": "2026.11.25 ~ 2027.02.14",
       "start": "2026-11-25",
       "end": "2027-02-14",
       "type": "전시",
       "source": "https://www.culture.go.kr/",
-      "note": "[경남 문화 알림] 의미는 그렇게 만들어진다. 장소: 경남도립미술관. 분야: 전시",
+      "note": "[경남 문화 알림] 《기계 인간 유령》. 장소: 경남도립미술관. 분야: 전시",
       "color": "#AF52DE",
       "tags": [
         "culture",
@@ -3487,29 +3487,6 @@
     },
     {
       "id": 1000112,
-      "title": "[창원] 경성 카스테라 1호점",
-      "amount": "",
-      "period": "2026.12.04 ~ 2027.03.01",
-      "start": "2026-12-04",
-      "end": "2027-03-01",
-      "type": "공연",
-      "source": "https://www.culture.go.kr/",
-      "note": "[경남 문화 알림] [창원] 경성 카스테라 1호점. 장소: 가로수극장 [창원]. 분야: 뮤지컬/오페라",
-      "color": "#FF9500",
-      "tags": [
-        "culture",
-        "theater"
-      ],
-      "areaCd": 48,
-      "areaNm": "경남",
-      "sigunguCd": 48120,
-      "sigunguNm": "창원시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%80%EB%A1%9C%EC%88%98%EA%B7%B9%EC%9E%A5%20%5B%EC%B0%BD%EC%9B%90%5D",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000113,
       "title": "[창원] 슬기로운 신혼생활",
       "amount": "",
       "period": "2026.12.04 ~ 2027.01.03",
@@ -3528,6 +3505,29 @@
       "sigunguCd": 48120,
       "sigunguNm": "창원시",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%9E%91%EC%83%88%EC%95%84%ED%8A%B8%ED%99%80",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000113,
+      "title": "[창원] 경성 카스테라 1호점",
+      "amount": "",
+      "period": "2026.12.04 ~ 2027.03.01",
+      "start": "2026-12-04",
+      "end": "2027-03-01",
+      "type": "공연",
+      "source": "https://www.culture.go.kr/",
+      "note": "[경남 문화 알림] [창원] 경성 카스테라 1호점. 장소: 가로수극장 [창원]. 분야: 뮤지컬/오페라",
+      "color": "#FF9500",
+      "tags": [
+        "culture",
+        "theater"
+      ],
+      "areaCd": 48,
+      "areaNm": "경남",
+      "sigunguCd": 48120,
+      "sigunguNm": "창원시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%80%EB%A1%9C%EC%88%98%EA%B7%B9%EC%9E%A5%20%5B%EC%B0%BD%EC%9B%90%5D",
       "isAd": false,
       "benefits": []
     },
@@ -3693,29 +3693,6 @@
     },
     {
       "id": 1000121,
-      "title": "2026 청년사삼정감 아카이브 기획전 - 바다가 긴 땅",
-      "amount": "",
-      "period": "2026.11.21 ~ 2026.12.20",
-      "start": "2026-11-21",
-      "end": "2026-12-20",
-      "type": "전시",
-      "source": "https://www.culture.go.kr/",
-      "note": "[제주 문화 알림] 2026 청년사삼정감 아카이브 기획전 - 바다가 긴 땅. 장소: 제주4.3평화공원 제주4.3평화기념관. 분야: 전시",
-      "color": "#AF52DE",
-      "tags": [
-        "culture",
-        "exhibition"
-      ],
-      "areaCd": 50,
-      "areaNm": "제주",
-      "sigunguCd": 50110,
-      "sigunguNm": "제주시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC4.3%ED%8F%89%ED%99%94%EA%B3%B5%EC%9B%90%20%EC%A0%9C%EC%A3%BC4.3%ED%8F%89%ED%99%94%EA%B8%B0%EB%85%90%EA%B4%80",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000122,
       "title": "전시 연계 체험 프로그램 「나만의 실록 만들기」",
       "amount": "",
       "period": "2026.11.21 ~ 2026.12.19",
@@ -3734,6 +3711,29 @@
       "sigunguCd": 0,
       "sigunguNm": "전체",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EA%B5%AD",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000122,
+      "title": "2026 청년사삼정감 아카이브 기획전 - 바다가 긴 땅",
+      "amount": "",
+      "period": "2026.11.21 ~ 2026.12.20",
+      "start": "2026-11-21",
+      "end": "2026-12-20",
+      "type": "전시",
+      "source": "https://www.culture.go.kr/",
+      "note": "[제주 문화 알림] 2026 청년사삼정감 아카이브 기획전 - 바다가 긴 땅. 장소: 제주4.3평화공원 제주4.3평화기념관. 분야: 전시",
+      "color": "#AF52DE",
+      "tags": [
+        "culture",
+        "exhibition"
+      ],
+      "areaCd": 50,
+      "areaNm": "제주",
+      "sigunguCd": 50110,
+      "sigunguNm": "제주시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC4.3%ED%8F%89%ED%99%94%EA%B3%B5%EC%9B%90%20%EC%A0%9C%EC%A3%BC4.3%ED%8F%89%ED%99%94%EA%B8%B0%EB%85%90%EA%B4%80",
       "isAd": false,
       "benefits": []
     },
@@ -4014,29 +4014,6 @@
     },
     {
       "id": 1000135,
-      "title": "짓고 쓰다 - 건축과 기록",
-      "amount": "",
-      "period": "2026.09.08 ~ 2026.12.07",
-      "start": "2026-09-08",
-      "end": "2026-12-07",
-      "type": "전시",
-      "source": "https://www.culture.go.kr/",
-      "note": "[전북 문화 알림] 짓고 쓰다 - 건축과 기록. 장소: 국립전주박물관. 분야: 전시",
-      "color": "#AF52DE",
-      "tags": [
-        "culture",
-        "exhibition"
-      ],
-      "areaCd": 52,
-      "areaNm": "전북",
-      "sigunguCd": 52110,
-      "sigunguNm": "전주시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%AD%EB%A6%BD%EC%A0%84%EC%A3%BC%EB%B0%95%EB%AC%BC%EA%B4%80",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000136,
       "title": "국립민속국악원 국악스테이지",
       "amount": "",
       "period": "2026.09.12 ~ 2026.12.26",
@@ -4058,7 +4035,7 @@
       "benefits": []
     },
     {
-      "id": 1000137,
+      "id": 1000136,
       "title": "《징게 맹갱 외에밋들, 물이 있던 자리》",
       "amount": "",
       "period": "2026.10.23 ~ 2027.02.14",
@@ -4081,7 +4058,7 @@
       "benefits": []
     },
     {
-      "id": 1000138,
+      "id": 1000137,
       "title": "전북미술사 연구시리즈Ⅱ《참여의 미술, 온다라미술관》",
       "amount": "",
       "period": "2026.10.23 ~ 2027.02.14",
@@ -4104,7 +4081,7 @@
       "benefits": []
     },
     {
-      "id": 1000139,
+      "id": 1000138,
       "title": "[전주] 배꼽 쏟고 눈물 잡는 연극 <보물찾기>",
       "amount": "",
       "period": "2026.11.13 ~ 2026.12.27",
@@ -4127,7 +4104,7 @@
       "benefits": []
     },
     {
-      "id": 1000140,
+      "id": 1000139,
       "title": "2026 보석박물관 순회展 <행운을 부르는 보석, 탄생석>",
       "amount": "",
       "period": "2026.11.13 ~ 2026.12.27",
@@ -4150,7 +4127,7 @@
       "benefits": []
     },
     {
-      "id": 1000141,
+      "id": 1000140,
       "title": "[전주] 오늘부터 맑음",
       "amount": "",
       "period": "2026.11.28 ~ 2026.12.26",
@@ -4173,48 +4150,71 @@
       "benefits": []
     },
     {
-      "id": 1000142,
-      "title": "군산시립예술단 합동연주회: 헨델 오라토리오, 메시아",
+      "id": 1000141,
+      "title": "조민지 개인전 《스며들고, 사라지는》",
       "amount": "",
-      "period": "2026.12.10 ~ 2026.12.10",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "type": "문화행사",
+      "period": "2026.12.01 ~ 2026.12.13",
+      "start": "2026-12-01",
+      "end": "2026-12-13",
+      "type": "전시",
       "source": "https://www.culture.go.kr/",
-      "note": "[서울 문화 알림] 군산시립예술단 합동연주회: 헨델 오라토리오, 메시아. 장소: 군산예술의전당 대공연장. 분야: 음악/콘서트",
-      "color": "#5AC8FA",
+      "note": "[전북 문화 알림] 조민지 개인전 《스며들고, 사라지는》. 장소: 서학동사진미술관. 분야: 전시",
+      "color": "#AF52DE",
       "tags": [
-        "culture"
+        "culture",
+        "exhibition"
       ],
-      "areaCd": 11,
-      "areaNm": "서울",
-      "sigunguCd": 11650,
-      "sigunguNm": "서초구",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%B0%EC%82%B0%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
+      "areaCd": 52,
+      "areaNm": "전북",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%ED%95%99%EB%8F%99%EC%82%AC%EC%A7%84%EB%AF%B8%EC%88%A0%EA%B4%80",
       "isAd": false,
-      "benefits": [
-        "서울사랑상품권"
-      ]
+      "benefits": []
+    },
+    {
+      "id": 1000142,
+      "title": "ZAKHO 개인전 《HAPPY BOOM!》",
+      "amount": "",
+      "period": "2026.12.05 ~ 2026.12.30",
+      "start": "2026-12-05",
+      "end": "2026-12-30",
+      "type": "전시",
+      "source": "https://www.culture.go.kr/",
+      "note": "[전북 문화 알림] ZAKHO 개인전 《HAPPY BOOM!》. 장소: 서신갤러리 별관. 분야: 전시",
+      "color": "#AF52DE",
+      "tags": [
+        "culture",
+        "exhibition"
+      ],
+      "areaCd": 52,
+      "areaNm": "전북",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%8B%A0%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EB%B3%84%EA%B4%80",
+      "isAd": false,
+      "benefits": []
     },
     {
       "id": 1000143,
-      "title": "[전주] 이은미 콘서트 with 오케스트라 : 추억이 핀다",
+      "title": "[전주] 화약(花約): 암행어사 실종사건",
       "amount": "",
-      "period": "2026.12.12 ~ 2026.12.12",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "type": "문화행사",
+      "period": "2026.12.09 ~ 2026.12.09",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "type": "공연",
       "source": "https://www.culture.go.kr/",
-      "note": "[전북 문화 알림] [전주] 이은미 콘서트 with 오케스트라 : 추억이 핀다. 장소: 전북대학교 삼성문화회관. 분야: 음악/콘서트",
-      "color": "#5AC8FA",
+      "note": "[전북 문화 알림] [전주] 화약(花約): 암행어사 실종사건. 장소: 전주한벽문화관 한벽공연장. 분야: 뮤지컬/오페라",
+      "color": "#FF9500",
       "tags": [
-        "culture"
+        "culture",
+        "theater"
       ],
       "areaCd": 52,
       "areaNm": "전북",
       "sigunguCd": 52110,
       "sigunguNm": "전주시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%20%EC%82%BC%EC%84%B1%EB%AC%B8%ED%99%94%ED%9A%8C%EA%B4%80",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EC%A3%BC%ED%95%9C%EB%B2%BD%EB%AC%B8%ED%99%94%EA%B4%80%20%ED%95%9C%EB%B2%BD%EA%B3%B5%EC%97%B0%EC%9E%A5",
       "isAd": false,
       "benefits": []
     },
