@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "items": [
     {
       "id": 501100,
@@ -1442,29 +1442,6 @@
     },
     {
       "id": 1000024,
-      "title": "대전광역시 서예진흥원 <2026 전통서예교육프로그램-한글>",
-      "amount": "",
-      "period": "2026.08.27 ~ 2026.12.10",
-      "start": "2026-08-27",
-      "end": "2026-12-10",
-      "type": "교육/체험",
-      "source": "https://www.culture.go.kr/",
-      "note": "[대전 문화 알림] 대전광역시 서예진흥원 <2026 전통서예교육프로그램-한글>. 장소: 전국. 분야: 교육/체험",
-      "color": "#FF2D55",
-      "tags": [
-        "culture",
-        "education"
-      ],
-      "areaCd": 30,
-      "areaNm": "대전",
-      "sigunguCd": 0,
-      "sigunguNm": "전체",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EA%B5%AD",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000025,
       "title": "대전광역시 서예진흥원 <2026 제4기 서예교육 전문인력 양성과정>",
       "amount": "",
       "period": "2026.09.01 ~ 2027.01.26",
@@ -1487,7 +1464,7 @@
       "benefits": []
     },
     {
-      "id": 1000026,
+      "id": 1000025,
       "title": "하반기 열린수장고 소장품 기획전 《풀의 시간》",
       "amount": "",
       "period": "2026.09.08 ~ 2026.12.20",
@@ -1510,7 +1487,7 @@
       "benefits": []
     },
     {
-      "id": 1000027,
+      "id": 1000026,
       "title": "지역미술조명사업III 《선과 색, 지역의 기억》",
       "amount": "",
       "period": "2026.10.21 ~ 2027.01.31",
@@ -1533,7 +1510,7 @@
       "benefits": []
     },
     {
-      "id": 1000028,
+      "id": 1000027,
       "title": "[대전] 연극 <히든퍼즐>",
       "amount": "",
       "period": "2026.10.29 ~ 2026.12.27",
@@ -1552,6 +1529,29 @@
       "sigunguCd": 30140,
       "sigunguNm": "중구",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%9F%B0%EB%8D%98%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80%20%5B%EB%8C%80%EC%A0%84%20%EC%A4%91%EA%B5%AC%5D",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000028,
+      "title": "2026 대전시립박물관 특별전 <조선 선비 인생게임>",
+      "amount": "",
+      "period": "2026.11.05 ~ 2027.03.31",
+      "start": "2026-11-05",
+      "end": "2027-03-31",
+      "type": "전시",
+      "source": "https://www.culture.go.kr/",
+      "note": "[대전 문화 알림] 2026 대전시립박물관 특별전 <조선 선비 인생게임>. 장소: 대전시립박물관. 분야: 전시",
+      "color": "#AF52DE",
+      "tags": [
+        "culture",
+        "exhibition"
+      ],
+      "areaCd": 30,
+      "areaNm": "대전",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EC%8B%9C%EB%A6%BD%EB%B0%95%EB%AC%BC%EA%B4%80",
       "isAd": false,
       "benefits": []
     },
@@ -1603,29 +1603,6 @@
     },
     {
       "id": 1000031,
-      "title": "'Invisible Actors'",
-      "amount": "",
-      "period": "2025.12.09 ~ 2026.12.10",
-      "start": "2025-12-09",
-      "end": "2026-12-10",
-      "type": "전시",
-      "source": "https://www.culture.go.kr/",
-      "note": "[대구 문화 알림] 'Invisible Actors'. 장소: 갤러리 팔조. 분야: 전시",
-      "color": "#AF52DE",
-      "tags": [
-        "culture",
-        "exhibition"
-      ],
-      "areaCd": 27,
-      "areaNm": "대구",
-      "sigunguCd": 0,
-      "sigunguNm": "전체",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%ED%8C%94%EC%A1%B0",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000032,
       "title": "국립대구박물관 문화유산 그림단추",
       "amount": "",
       "period": "2026.01.03 ~ 2026.12.31",
@@ -1648,7 +1625,7 @@
       "benefits": []
     },
     {
-      "id": 1000033,
+      "id": 1000032,
       "title": "왕영미 개인전 《Sunflower Codes》",
       "amount": "",
       "period": "2026.07.01 ~ 2026.12.31",
@@ -1671,7 +1648,7 @@
       "benefits": []
     },
     {
-      "id": 1000034,
+      "id": 1000033,
       "title": "개관 15주년 기념 소장품 특별전 《고야의 판화: 나는 그것을 보았다》",
       "amount": "",
       "period": "2026.09.15 ~ 2027.02.14",
@@ -1694,30 +1671,7 @@
       "benefits": []
     },
     {
-      "id": 1000035,
-      "title": "청소년 진로·직업 체험프로그램 <미술관에서 만나는 내:일>",
-      "amount": "",
-      "period": "2026.09.17 ~ 2026.12.10",
-      "start": "2026-09-17",
-      "end": "2026-12-10",
-      "type": "교육/체험",
-      "source": "https://www.culture.go.kr/",
-      "note": "[대구 문화 알림] 청소년 진로·직업 체험프로그램 <미술관에서 만나는 내:일>. 장소: 전국. 분야: 교육/체험",
-      "color": "#FF2D55",
-      "tags": [
-        "culture",
-        "education"
-      ],
-      "areaCd": 27,
-      "areaNm": "대구",
-      "sigunguCd": 0,
-      "sigunguNm": "전체",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EA%B5%AD",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000036,
+      "id": 1000034,
       "title": "2026 어미홀 프로젝트 《스테판 티데: 시간의 어긋남》",
       "amount": "",
       "period": "2026.10.20 ~ 2027.02.14",
@@ -1740,7 +1694,7 @@
       "benefits": []
     },
     {
-      "id": 1000037,
+      "id": 1000035,
       "title": "유리상자 시리즈展 우덕하 REVERSE FLOW",
       "amount": "",
       "period": "2026.10.27 ~ 2026.12.20",
@@ -1763,7 +1717,7 @@
       "benefits": []
     },
     {
-      "id": 1000038,
+      "id": 1000036,
       "title": "[대구] 보잉보잉",
       "amount": "",
       "period": "2026.10.30 ~ 2027.01.03",
@@ -1786,7 +1740,7 @@
       "benefits": []
     },
     {
-      "id": 1000039,
+      "id": 1000037,
       "title": "[대구] 북경반점",
       "amount": "",
       "period": "2026.11.03 ~ 2026.12.23",
@@ -1805,6 +1759,52 @@
       "sigunguCd": 0,
       "sigunguNm": "전체",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EC%95%84%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%95%84%ED%8A%B8%ED%99%80",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000038,
+      "title": "보존과학자가 들려주는 고대 나무 이야기",
+      "amount": "",
+      "period": "2026.11.03 ~ 2027.10.04",
+      "start": "2026-11-03",
+      "end": "2027-10-04",
+      "type": "전시",
+      "source": "https://www.culture.go.kr/",
+      "note": "[대구 문화 알림] 보존과학자가 들려주는 고대 나무 이야기. 장소: 국립대구박물관. 분야: 전시",
+      "color": "#AF52DE",
+      "tags": [
+        "culture",
+        "exhibition"
+      ],
+      "areaCd": 27,
+      "areaNm": "대구",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%AD%EB%A6%BD%EB%8C%80%EA%B5%AC%EB%B0%95%EB%AC%BC%EA%B4%80",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000039,
+      "title": "제26회 이인성미술상 수상자 《이명미: 더 이상은 말할 수 없다》",
+      "amount": "",
+      "period": "2026.11.03 ~ 2027.02.14",
+      "start": "2026-11-03",
+      "end": "2027-02-14",
+      "type": "전시",
+      "source": "https://www.culture.go.kr/",
+      "note": "[대구 문화 알림] 제26회 이인성미술상 수상자 《이명미: 더 이상은 말할 수 없다》. 장소: 대구미술관. 분야: 전시",
+      "color": "#AF52DE",
+      "tags": [
+        "culture",
+        "exhibition"
+      ],
+      "areaCd": 27,
+      "areaNm": "대구",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%EB%AF%B8%EC%88%A0%EA%B4%80",
       "isAd": false,
       "benefits": []
     },
@@ -2981,27 +2981,26 @@
     },
     {
       "id": 1000090,
-      "title": "[천안] 최미경 피아노 독주회",
+      "title": "[공주] 김소현×손준호: 뮤지컬 갈라 콘서트",
       "amount": "",
-      "period": "2026.12.10 ~ 2026.12.10",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "type": "문화행사",
+      "period": "2026.12.11 ~ 2026.12.11",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "type": "공연",
       "source": "https://www.culture.go.kr/",
-      "note": "[서울 문화 알림] [천안] 최미경 피아노 독주회. 장소: 천안예술의전당 소공연장. 분야: 음악/콘서트",
-      "color": "#5AC8FA",
+      "note": "[충남 문화 알림] [공주] 김소현×손준호: 뮤지컬 갈라 콘서트. 장소: 공주문예회관 대공연장. 분야: 뮤지컬/오페라",
+      "color": "#FF9500",
       "tags": [
-        "culture"
+        "culture",
+        "theater"
       ],
-      "areaCd": 11,
-      "areaNm": "서울",
-      "sigunguCd": 11650,
-      "sigunguNm": "서초구",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%9C%EC%95%88%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9%20%EC%86%8C%EA%B3%B5%EC%97%B0%EC%9E%A5",
+      "areaCd": 44,
+      "areaNm": "충남",
+      "sigunguCd": 44150,
+      "sigunguNm": "공주시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B3%B5%EC%A3%BC%EB%AC%B8%EC%98%88%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
       "isAd": false,
-      "benefits": [
-        "서울사랑상품권"
-      ]
+      "benefits": []
     },
     {
       "id": 1000091,
@@ -3028,26 +3027,27 @@
     },
     {
       "id": 1000092,
-      "title": "[공주] 김소현×손준호: 뮤지컬 갈라 콘서트",
+      "title": "천안, 춤으로 물들다: 세대를 잇고, 시간을 피우다",
       "amount": "",
-      "period": "2026.12.11 ~ 2026.12.11",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "type": "공연",
+      "period": "2026.12.12 ~ 2026.12.12",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "type": "문화행사",
       "source": "https://www.culture.go.kr/",
-      "note": "[충남 문화 알림] [공주] 김소현×손준호: 뮤지컬 갈라 콘서트. 장소: 공주문예회관 대공연장. 분야: 뮤지컬/오페라",
-      "color": "#FF9500",
+      "note": "[서울 문화 알림] 천안, 춤으로 물들다: 세대를 잇고, 시간을 피우다. 장소: 천안예술의전당 대공연장. 분야: 무용/발레",
+      "color": "#5AC8FA",
       "tags": [
-        "culture",
-        "theater"
+        "culture"
       ],
-      "areaCd": 44,
-      "areaNm": "충남",
-      "sigunguCd": 44150,
-      "sigunguNm": "공주시",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B3%B5%EC%A3%BC%EB%AC%B8%EC%98%88%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
+      "areaCd": 11,
+      "areaNm": "서울",
+      "sigunguCd": 11650,
+      "sigunguNm": "서초구",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%9C%EC%95%88%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
       "isAd": false,
-      "benefits": []
+      "benefits": [
+        "서울사랑상품권"
+      ]
     },
     {
       "id": 1000093,
@@ -3238,59 +3238,14 @@
     },
     {
       "id": 1000101,
-      "title": "[의성] 사의찬미",
+      "title": "제11회 안동청춘합창단 정기연주회: 노래로 피어나는 청춘",
       "amount": "",
-      "period": "2026.12.09 ~ 2026.12.10",
-      "start": "2026-12-09",
-      "end": "2026-12-10",
-      "type": "공연",
-      "source": "https://www.culture.go.kr/",
-      "note": "[경북 문화 알림] [의성] 사의찬미. 장소: 의성문화회관. 분야: 뮤지컬/오페라",
-      "color": "#FF9500",
-      "tags": [
-        "culture",
-        "theater"
-      ],
-      "areaCd": 47,
-      "areaNm": "경북",
-      "sigunguCd": 47750,
-      "sigunguNm": "의성군",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%98%EC%84%B1%EB%AC%B8%ED%99%94%ED%9A%8C%EA%B4%80",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000102,
-      "title": "구미왕산초등학교 학생오케스트라 제12회 정기연주회",
-      "amount": "",
-      "period": "2026.12.10 ~ 2026.12.10",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
+      "period": "2026.12.11 ~ 2026.12.11",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
       "type": "문화행사",
       "source": "https://www.culture.go.kr/",
-      "note": "[경북 문화 알림] 구미왕산초등학교 학생오케스트라 제12회 정기연주회. 장소: 구미시문화예술회관 대공연장. 분야: 음악/콘서트",
-      "color": "#5AC8FA",
-      "tags": [
-        "culture"
-      ],
-      "areaCd": 47,
-      "areaNm": "경북",
-      "sigunguCd": 0,
-      "sigunguNm": "전체",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%AC%EB%AF%B8%EC%8B%9C%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000103,
-      "title": "경주시립신라고취대 제10회 정기공연: 경주人",
-      "amount": "",
-      "period": "2026.12.10 ~ 2026.12.10",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "type": "문화행사",
-      "source": "https://www.culture.go.kr/",
-      "note": "[서울 문화 알림] 경주시립신라고취대 제10회 정기공연: 경주人. 장소: 경주예술의전당 대공연장(화랑홀). 분야: 음악/콘서트",
+      "note": "[서울 문화 알림] 제11회 안동청춘합창단 정기연주회: 노래로 피어나는 청춘. 장소: 안동문화예술의전당 백조홀. 분야: 음악/콘서트",
       "color": "#5AC8FA",
       "tags": [
         "culture"
@@ -3299,11 +3254,56 @@
       "areaNm": "서울",
       "sigunguCd": 11650,
       "sigunguNm": "서초구",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EC%A3%BC%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5%28%ED%99%94%EB%9E%91%ED%99%80%29",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%88%EB%8F%99%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9%20%EB%B0%B1%EC%A1%B0%ED%99%80",
       "isAd": false,
       "benefits": [
         "서울사랑상품권"
       ]
+    },
+    {
+      "id": 1000102,
+      "title": "[포항] 마리 퀴리",
+      "amount": "",
+      "period": "2026.12.11 ~ 2026.12.12",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "type": "공연",
+      "source": "https://www.culture.go.kr/",
+      "note": "[경북 문화 알림] [포항] 마리 퀴리. 장소: 포항문화예술회관 대공연장. 분야: 뮤지컬/오페라",
+      "color": "#FF9500",
+      "tags": [
+        "culture",
+        "theater"
+      ],
+      "areaCd": 47,
+      "areaNm": "경북",
+      "sigunguCd": 47110,
+      "sigunguNm": "포항시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8F%AC%ED%95%AD%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000103,
+      "title": "[문경] 크로키키 브라더스",
+      "amount": "",
+      "period": "2026.12.11 ~ 2026.12.12",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "type": "문화행사",
+      "source": "https://www.culture.go.kr/",
+      "note": "[경북 문화 알림] [문경] 크로키키 브라더스. 장소: 문경문화예술회관 문희아트홀. 분야: 기타",
+      "color": "#5AC8FA",
+      "tags": [
+        "culture"
+      ],
+      "areaCd": 47,
+      "areaNm": "경북",
+      "sigunguCd": 47280,
+      "sigunguNm": "문경시",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AC%B8%EA%B2%BD%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80%20%EB%AC%B8%ED%9D%AC%EC%95%84%ED%8A%B8%ED%99%80",
+      "isAd": false,
+      "benefits": []
     },
     {
       "id": 1000104,
@@ -3421,6 +3421,29 @@
     },
     {
       "id": 1000109,
+      "title": "의미는 그렇게 만들어진다",
+      "amount": "",
+      "period": "2026.11.25 ~ 2027.02.14",
+      "start": "2026-11-25",
+      "end": "2027-02-14",
+      "type": "전시",
+      "source": "https://www.culture.go.kr/",
+      "note": "[경남 문화 알림] 의미는 그렇게 만들어진다. 장소: 경남도립미술관. 분야: 전시",
+      "color": "#AF52DE",
+      "tags": [
+        "culture",
+        "exhibition"
+      ],
+      "areaCd": 48,
+      "areaNm": "경남",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%82%A8%EB%8F%84%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80",
+      "isAd": false,
+      "benefits": []
+    },
+    {
+      "id": 1000110,
       "title": "경남도립미술관 × 비바프 협력 스크리닝 《환영들: 렌즈, 눈, 스크린》",
       "amount": "",
       "period": "2026.11.25 ~ 2026.12.27",
@@ -3443,7 +3466,7 @@
       "benefits": []
     },
     {
-      "id": 1000110,
+      "id": 1000111,
       "title": "《기계 인간 유령》",
       "amount": "",
       "period": "2026.11.25 ~ 2027.02.14",
@@ -3452,29 +3475,6 @@
       "type": "전시",
       "source": "https://www.culture.go.kr/",
       "note": "[경남 문화 알림] 《기계 인간 유령》. 장소: 경남도립미술관. 분야: 전시",
-      "color": "#AF52DE",
-      "tags": [
-        "culture",
-        "exhibition"
-      ],
-      "areaCd": 48,
-      "areaNm": "경남",
-      "sigunguCd": 0,
-      "sigunguNm": "전체",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%82%A8%EB%8F%84%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000111,
-      "title": "의미는 그렇게 만들어진다",
-      "amount": "",
-      "period": "2026.11.25 ~ 2027.02.14",
-      "start": "2026-11-25",
-      "end": "2027-02-14",
-      "type": "전시",
-      "source": "https://www.culture.go.kr/",
-      "note": "[경남 문화 알림] 의미는 그렇게 만들어진다. 장소: 경남도립미술관. 분야: 전시",
       "color": "#AF52DE",
       "tags": [
         "culture",
@@ -4200,27 +4200,26 @@
     },
     {
       "id": 1000143,
-      "title": "군산시립예술단 합동연주회: 헨델 오라토리오, 메시아",
+      "title": "[군산] 할머니 엄마",
       "amount": "",
-      "period": "2026.12.10 ~ 2026.12.10",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "type": "문화행사",
+      "period": "2026.12.12 ~ 2026.12.12",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "type": "공연",
       "source": "https://www.culture.go.kr/",
-      "note": "[서울 문화 알림] 군산시립예술단 합동연주회: 헨델 오라토리오, 메시아. 장소: 군산예술의전당 대공연장. 분야: 음악/콘서트",
-      "color": "#5AC8FA",
+      "note": "[전북 문화 알림] [군산] 할머니 엄마. 장소: 군산어린이공연장. 분야: 뮤지컬/오페라",
+      "color": "#FF9500",
       "tags": [
-        "culture"
+        "culture",
+        "theater"
       ],
-      "areaCd": 11,
-      "areaNm": "서울",
-      "sigunguCd": 11650,
-      "sigunguNm": "서초구",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%B0%EC%82%B0%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
+      "areaCd": 52,
+      "areaNm": "전북",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%B0%EC%82%B0%EC%96%B4%EB%A6%B0%EC%9D%B4%EA%B3%B5%EC%97%B0%EC%9E%A5",
       "isAd": false,
-      "benefits": [
-        "서울사랑상품권"
-      ]
+      "benefits": []
     },
     {
       "id": 1000144,
