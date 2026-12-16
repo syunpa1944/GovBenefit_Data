@@ -2246,28 +2246,6 @@
     },
     {
       "id": 1000059,
-      "title": "춤추는 지휘자 백윤학과 함께하는 〈A Winter Symphony〉",
-      "amount": "",
-      "period": "2026.12.16 ~ 2026.12.16",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "type": "문화행사",
-      "source": "https://www.culture.go.kr/",
-      "note": "[세종 문화 알림] 춤추는 지휘자 백윤학과 함께하는 〈A Winter Symphony〉. 장소: 세종문화예술회관. 분야: 음악/콘서트",
-      "color": "#5AC8FA",
-      "tags": [
-        "culture"
-      ],
-      "areaCd": 36,
-      "areaNm": "세종",
-      "sigunguCd": 0,
-      "sigunguNm": "전체",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80",
-      "isAd": false,
-      "benefits": []
-    },
-    {
-      "id": 1000060,
       "title": "연극 <더 드레서>",
       "amount": "",
       "period": "2026.12.18 ~ 2026.12.19",
@@ -2290,6 +2268,29 @@
       "benefits": [
         "서울사랑상품권"
       ]
+    },
+    {
+      "id": 1000060,
+      "title": "[세종] 오늘은 현금, 내일은 외상!",
+      "amount": "",
+      "period": "2026.12.19 ~ 2026.12.19",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "type": "공연",
+      "source": "https://www.culture.go.kr/",
+      "note": "[세종 문화 알림] [세종] 오늘은 현금, 내일은 외상!. 장소: 세종문화예술회관 대공연장. 분야: 연극",
+      "color": "#FF9500",
+      "tags": [
+        "culture",
+        "theater"
+      ],
+      "areaCd": 36,
+      "areaNm": "세종",
+      "sigunguCd": 0,
+      "sigunguNm": "전체",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%9A%8C%EA%B4%80%20%EB%8C%80%EA%B3%B5%EC%97%B0%EC%9E%A5",
+      "isAd": false,
+      "benefits": []
     },
     {
       "id": 1000061,
